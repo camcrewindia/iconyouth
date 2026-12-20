@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delegate Registration — ICON YOUTH 2027 | MYAS &amp; Yenepoya</title>
+  <meta name="description" content="Official Delegate Registration Form for ICON YOUTH 2027: Integrative Approaches to Health, Sports Science and Youth Resilience (2–4 February 2027)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=22" />
+</head>
+<body class="register-page">
+
+  <!-- Floating Pill Navigation -->
+  <header class="navbar-wrapper" id="top">
+    <div class="header-logos-pill" aria-label="Organiser Logos">
+      <a href="index.html" aria-label="Back to Home">
+        <img src="assets/logos/yenepoya.png?v=2" alt="Yenepoya" class="hl-yenepoya" />
+      </a>
+      <img src="assets/logos/myas.svg" alt="Ministry of Youth Affairs and Sports" class="hl-myas" />
+      <img src="assets/logos/my-bharat.png?v=2" alt="MY Bharat" class="hl-mybharat" />
+    </div>
+
+    <nav class="navbar" aria-label="Primary Navigation">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#tracks">Tracks</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="index.html#ideathon">Ideathon</a></li>
+        <li><a href="index.html#schedule">Schedule</a></li>
+        <li><a href="index.html#guidelines">Guidelines</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="register.html" class="btn btn-lime nav-cta">
+          <span>Register Now</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Registration Page Hero -->
+    <section class="reg-page-hero">
+      <div class="container">
+        <div class="reg-hero-grid">
+          <div class="reg-hero-left">
+            <span class="eyebrow">ICON YOUTH 2027 &bull; 2–4 FEBRUARY 2027 &bull; YENEPOYA UNIVERSITY</span>
+            <h1 class="hero-title">
+              <span class="title-dark">Delegate <span class="title-year">Registration</span></span>
+              <span class="title-muted">Integrative Approaches to Health, Sports Science &amp; Youth Resilience</span>
+            </h1>
+            <p class="reg-hero-desc">
+              Open to MY Bharat Youth Volunteers, NSS Volunteers, NCC Cadets, Sports Achievers &amp; Young Athletes, Students from Health Sciences &amp; Allied Health Sciences Programmes, and Other Exceptional Young Achievers &amp; Youth Leaders.
+            </p>
+          </div>
+
+          <div class="reg-hero-meta-card">
+            <div class="reg-meta-row">
+              <span>Last Date for Registration</span>
+              <strong>10th January 2027</strong>
+            </div>
+            <div class="reg-meta-row">
+              <span>Poster Abstract Deadline</span>
+              <strong>15th January 2027</strong>
+            </div>
+            <div class="reg-meta-row">
+              <span>Venue</span>
+              <strong>Yendurance Zone, Mangalore</strong>
+            </div>
+            <a href="index.html" class="btn btn-outline-light btn-full">
+              <span>&larr; Back to Conference Home</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section class="section reg-form-section">
+      <div class="container">
+        <!-- Delegate Type Switcher -->
+        <div class="reg-type-bar">
+          <div class="reg-type-info">
+            <span class="pill-tag pill-lime">SELECT CATEGORY</span>
+            <h2>Delegate Registration Form</h2>
+          </div>
+          <div class="reg-type-tabs" role="tablist" aria-label="Delegate Category">
+            <button type="button" class="reg-type-btn active" id="typeIndianBtn" data-type="indian" role="tab" aria-selected="true">Indian Delegate</button>
+            <button type="button" class="reg-type-btn" id="typeIntlBtn" data-type="international" role="tab" aria-selected="false">International Delegate</button>
+          </div>
+        </div>
+
+        <form id="delegateRegForm" class="reg-form-layout" novalidate>
+          <!-- Section 1: Personal Details -->
+          <div class="reg-form-card">
+            <div class="reg-card-head">
+              <span class="reg-step-num">01</span>
+              <div>
+                <h3>Personal Details</h3>
+                <p>Enter your details exactly as they appear on your official ID.</p>
+              </div>
+            </div>
+
+            <div class="reg-fields-grid">
+              <div class="fb-field reg-col-2">
+                <label for="regFullName">Full Name (as per official ID) <span class="req">*</span></label>
+                <input type="text" id="regFullName" name="fullName" placeholder="Enter your full name" required />
+              </div>
+
+              <div class="fb-field">
+                <label>Gender <span class="req">*</span></label>
+                <div class="reg-radio-pills">
+                  <label class="reg-choice"><input type="radio" name="gender" value="Male" required /><span>Male</span></label>
+                  <label class="reg-choice"><input type="radio" name="gender" value="Female" required /><span>Female</span></label>
+                </div>
+              </div>
+
+              <div class="fb-field">
+                <label for="regDob">Date of Birth <span class="req">*</span></label>
+                <input type="date" id="regDob" name="dob" required />
+              </div>
+
+              <div class="fb-field">
+                <label for="regAge">Age <span class="req">*</span></label>
+                <input type="number" id="regAge" name="age" min="16" max="60" placeholder="e.g. 22" required />
+              </div>
+
+              <div class="fb-field">
+                <label for="regEmail">Email ID <span class="req">*</span></label>
+                <input type="email" id="regEmail" name="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="fb-field reg-col-2">
+                <label for="regWhatsapp">WhatsApp Number <span class="req">*</span></label>
+                <input type="tel" id="regWhatsapp" name="whatsapp" placeholder="+91 98765 43210" required />
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Location & Institutional Affiliation -->
+          <div class="reg-form-card">
+            <div class="reg-card-head">
+              <span class="reg-step-num">02</span>
+              <div>
+                <h3>Location &amp; Institutional Affiliation</h3>
+                <p>Provide your current city, university/organisation, and designation.</p>
+              </div>
+            </div>
+
+            <div class="reg-fields-grid">
+              <div class="fb-field">
+                <label for="regCountry">Country <span class="req">*</span></label>
+                <input type="text" id="regCountry" name="country" value="India" placeholder="Country" required />
+              </div>
+
+              <div class="fb-field">
+                <label for="regState">State <span class="req">*</span></label>
+                <input type="text" id="regState" name="state" placeholder="State / Province" required />
+              </div>
+
+              <div class="fb-field">
+                <label for="regDistrict">District <span class="req">*</span></label>
+                <input type="text" id="regDistrict" name="district" placeholder="District" required />
+              </div>
+
+              <div class="fb-field">
+                <label for="regCity">City <span class="req">*</span></label>
+                <input type="text" id="regCity" name="city" placeholder="City" required />
+              </div>
+
+              <div class="fb-field reg-col-2">
+                <label for="regInstitution">Name of Institution / University <span class="req">*</span></label>
+                <input type="text" id="regInstitution" name="institution" placeholder="University / College / Organisation name" required />
+              </div>
+
+              <div class="fb-field reg-col-2">
+                <label>Designation / Current Status <span class="req">*</span></label>
+                <div class="reg-radio-grid">
+                  <label class="reg-choice"><input type="radio" name="designation" value="Undergraduate Student" required /><span>Undergraduate Student</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="Postgraduate Student" required /><span>Postgraduate Student</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="PhD Scholar" required /><span>PhD Scholar</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="Research Scholar" required /><span>Research Scholar</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="Medical / Healthcare Professional" required /><span>Medical / Healthcare Professional</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="Sports Professional / Coach" required /><span>Sports Professional / Coach</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="Youth Organisation Representative" required /><span>Youth Organisation Representative</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="NSS/NCC/My Bharat Volunteers" required /><span>NSS/NCC/My Bharat Volunteers</span></label>
+                  <label class="reg-choice"><input type="radio" name="designation" value="Other" required /><span>Other</span></label>
+                </div>
+              </div>
+
+              <div class="fb-field reg-col-2">
+                <label for="regHeadName">Name of Head of Institution / Guide / Programme Officer <span class="req">*</span></label>
+                <input type="text" id="regHeadName" name="headName" placeholder="Full name of Principal / Guide / Programme Officer" required />
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 3: Conference & Workshop Preferences -->
+          <div class="reg-form-card">
+            <div class="reg-card-head">
+              <span class="reg-step-num">03</span>
+              <div>
+                <h3>Scientific &amp; Workshop Preferences</h3>
+                <p>Select your interest in Poster Presentation, Youth Ideathon, and Pre-Conference Workshop (2nd Feb).</p>
+              </div>
+            </div>
+
+            <div class="reg-fields-grid">
+              <div class="fb-field">
+                <label>Are you interested in presenting a research paper (Poster Presentation)? <span class="req">*</span></label>
+                <div class="reg-radio-pills">
+                  <label class="reg-choice"><input type="radio" name="posterInterest" value="Yes" required /><span>Yes</span></label>
+                  <label class="reg-choice"><input type="radio" name="posterInterest" value="No" required /><span>No</span></label>
+                </div>
+              </div>
+
+              <div class="fb-field">
+                <label>Are you interested in participating in the Youth Ideathon (Track 4)? <span class="req">*</span></label>
+                <div class="reg-radio-pills">
+                  <label class="reg-choice"><input type="radio" name="ideathonInterest" value="Yes" required /><span>Yes</span></label>
+                  <label class="reg-choice"><input type="radio" name="ideathonInterest" value="No" required /><span>No</span></label>
+                </div>
+              </div>
+
+              <div class="fb-field reg-col-2">
+                <label>Which workshop would you like to attend on 2nd Feb? <span class="req">*</span></label>
+                <div class="reg-radio-grid">
+                  <label class="reg-choice"><input type="radio" name="workshop" value="Sports Injury Prevention and Management" required /><span>Sports Injury Prevention and Management</span></label>
+                  <label class="reg-choice"><input type="radio" name="workshop" value="Mental Health First Aid and Psychological Resilience" required /><span>Mental Health First Aid and Psychological Resilience</span></label>
+                  <label class="reg-choice"><input type="radio" name="workshop" value="Yoga, Mindfulness and Stress Management" required /><span>Yoga, Mindfulness and Stress Management</span></label>
+                  <label class="reg-choice"><input type="radio" name="workshop" value="Preventive Health Screening and Risk Assessment" required /><span>Preventive Health Screening and Risk Assessment</span></label>
+                  <label class="reg-choice"><input type="radio" name="workshop" value="Scientific Research Writing and Publication" required /><span>Scientific Research Writing and Publication</span></label>
+                  <label class="reg-choice"><input type="radio" name="workshop" value="BLS and First Aid training" required /><span>BLS and First Aid training</span></label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 4: Accommodation, Travel & Food -->
+          <div class="reg-form-card">
+            <div class="reg-card-head">
+              <span class="reg-step-num">04</span>
+              <div>
+                <h3>Accommodation, Travel &amp; Food</h3>
+                <p>Help us plan your stay and hospitality at Yenepoya University.</p>
+              </div>
+            </div>
+
+            <div class="reg-fields-grid">
+              <div class="fb-field">
+                <label>Do you require accommodation? <span class="req">*</span></label>
+                <div class="reg-radio-pills">
+                  <label class="reg-choice"><input type="radio" name="accommodation" value="Yes" required /><span>Yes</span></label>
+                  <label class="reg-choice"><input type="radio" name="accommodation" value="No" required /><span>No</span></label>
+                </div>
+              </div>
+
+              <div class="fb-field">
+                <label>Food Preference <span class="req">*</span></label>
+                <div class="reg-radio-pills">
+                  <label class="reg-choice"><input type="radio" name="food" value="Vegetarian" required /><span>Vegetarian</span></label>
+                  <label class="reg-choice"><input type="radio" name="food" value="Non-Vegetarian" required /><span>Non-Vegetarian</span></label>
+                </div>
+              </div>
+
+              <div class="fb-field">
+                <label for="regArrival">Date of Arrival <span class="req">*</span></label>
+                <input type="date" id="regArrival" name="arrivalDate" required />
+              </div>
+
+              <div class="fb-field">
+                <label for="regDeparture">Date of Departure <span class="req">*</span></label>
+                <input type="date" id="regDeparture" name="departureDate" required />
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 5: Documents, Achievements & Declarations -->
+          <div class="reg-form-card">
+            <div class="reg-card-head">
+              <span class="reg-step-num">05</span>
+              <div>
+                <h3>Documents, Achievements &amp; Declarations</h3>
+                <p>Upload 1 supported file (PDF, document, or image, max 100 MB) for each document field.</p>
+              </div>
+            </div>
+
+            <div class="reg-fields-grid">
+              <div class="fb-field">
+                <label for="regIdCard">Upload Student / Institutional ID Card <span class="req">*</span></label>
+                <label class="reg-file-drop" for="regIdCard">
+                  <input type="file" id="regIdCard" name="idCard" accept=".pdf,.doc,.docx,image/*" required />
+                  <span class="reg-file-btn">Choose File</span>
+                  <span class="reg-file-name" id="regIdCardName">No file selected (PDF, DOC, Image &bull; Max 100 MB)</span>
+                </label>
+              </div>
+
+              <div class="fb-field">
+                <label for="regLetter" id="letterFieldLabel">Upload Deputation Letter (if applicable) <span class="req">*</span></label>
+                <label class="reg-file-drop" for="regLetter">
+                  <input type="file" id="regLetter" name="letter" accept=".pdf,.doc,.docx,image/*" required />
+                  <span class="reg-file-btn">Choose File</span>
+                  <span class="reg-file-name" id="regLetterName">No file selected (PDF, DOC, Image &bull; Max 100 MB)</span>
+                </label>
+              </div>
+
+              <div class="fb-field reg-col-2">
+                <label for="regHobbies">Hobby / Achievements ? <span class="req">*</span></label>
+                <textarea id="regHobbies" name="hobbies" rows="3" placeholder="Share your hobbies, sports achievements, leadership roles, or awards..." required></textarea>
+              </div>
+
+              <div class="fb-field reg-col-2">
+                <label>Please confirm the following declarations <span class="req">*</span></label>
+                <div class="reg-check-list">
+                  <label class="reg-check-item">
+                    <input type="checkbox" name="declarations" value="accurate" required />
+                    <span>I confirm that the information provided is accurate.</span>
+                  </label>
+                  <label class="reg-check-item">
+                    <input type="checkbox" name="declarations" value="rules" required />
+                    <span>I agree to abide by the rules and guidelines of ICON YOUTH 2027.</span>
+                  </label>
+                  <label class="reg-check-item">
+                    <input type="checkbox" name="declarations" value="media" required />
+                    <span>I consent to the use of photographs and videos taken during the conference for academic and promotional purposes.</span>
+                  </label>
+                  <label class="reg-check-item">
+                    <input type="checkbox" name="declarations" value="confirmation" required />
+                    <span>I understand that registration confirmation will be communicated by the Organising Committee.</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Submit Bar -->
+          <div class="reg-submit-card">
+            <div class="reg-submit-actions">
+              <button type="submit" class="btn btn-lime btn-lg">
+                <span>Submit Delegate Registration</span>
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <a id="officialGoogleFormLink" href="https://forms.gle/XtkQBwirVg2gfbth9" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+                <span>Open Official Google Form &nearr;</span>
+              </a>
+            </div>
+            <p class="reg-form-status" id="regFormStatus" role="status" aria-live="polite" hidden></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Footer -->
+  <footer class="footer-dark" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="pill-tag pill-lime">JOIN US AS WE SHAPE THE FUTURE TOGETHER!</span>
+        <h2>Empowering Youth, Building the Nation!</h2>
+        <p class="footer-sub">For More Information, Nominations &amp; Registration</p>
+      </div>
+
+      <div class="footer-contact-card">
+        <p class="contact-role">Organising Secretary</p>
+        <h3>Dr. Ashwini S Shetty</h3>
+        <div class="contact-links">
+          <a href="tel:08242206000">Ph: 0824 2206000 / 3506000</a>
+          <a href="tel:09964372938">Mob: 099643 72938</a>
+          <a href="mailto:iconyouth2027@yenepoya.edu.in" class="email-highlight">iconyouth2027@yenepoya.edu.in</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2027 ICON YOUTH &bull; Ministry of Youth Affairs and Sports (Govt. of India) &amp; Yenepoya (Deemed to be University). All rights reserved.</p>
+      <div class="footer-bottom-right">
+        <span class="footer-credit">Site by <a href="https://camqrew.in" target="_blank" rel="noopener noreferrer" class="site-credit">camqrew.in</a></span>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+</body>
+</html>
