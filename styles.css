@@ -67,6 +67,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
@@ -75,7 +76,7 @@ body {
   color: var(--text);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img {
@@ -1830,6 +1831,53 @@ a {
 }
 
 /* Speaker Card Grid — Template from Uploaded Design */
+.speaker-group {
+  margin-bottom: 56px;
+}
+
+.speaker-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.speaker-group[hidden] {
+  display: none;
+}
+
+.speaker-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.speaker-group-head h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.025em;
+  margin-bottom: 4px;
+}
+
+.speaker-group-head p {
+  font-size: 0.92rem;
+  color: var(--text-light-muted);
+}
+
+.speaker-group-count {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-amber);
+  background: rgba(255, 153, 0, 0.12);
+  border: 1px solid rgba(255, 153, 0, 0.3);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
 .speakers-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

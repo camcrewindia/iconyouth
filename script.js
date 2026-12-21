@@ -332,6 +332,7 @@ document.addEventListener('DOMContentLoaded', () => {
      8. Speakers Page: Filter, Search & Modal
      ----------------------------------------- */
   const speakerCards = document.querySelectorAll('.sp-card');
+  const speakerGroups = document.querySelectorAll('.speaker-group');
   const filterBtns = document.querySelectorAll('.sp-filter');
   const searchInput = document.getElementById('speakerSearch');
   const emptyState = document.getElementById('speakersEmpty');
@@ -360,6 +361,11 @@ document.addEventListener('DOMContentLoaded', () => {
           card.classList.add('is-visible');
           visibleCount++;
         }
+      });
+
+      speakerGroups.forEach((group) => {
+        const visibleInGroup = group.querySelectorAll('.sp-card:not([hidden])').length;
+        group.hidden = visibleInGroup === 0;
       });
 
       if (emptyState) {
