@@ -763,6 +763,102 @@ a {
 }
 
 /* =========================================
+   PATRONS SECTION (HOME PAGE)
+   ========================================= */
+.patrons-section {
+  background: #141312;
+  color: #ffffff;
+  border-radius: 40px;
+  padding: 76px 0 84px;
+}
+
+.patrons-head h2 {
+  color: #ffffff;
+}
+
+.patrons-sub {
+  color: var(--text-light-muted);
+}
+
+.speakers-grid.patrons-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.speakers-grid.patrons-grid .sp-card {
+  flex: 0 1 290px;
+  width: 100%;
+}
+
+.secretary-section {
+  background: var(--bg);
+  padding: 64px 0 40px;
+}
+
+.patron-secretary-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.secretary-title {
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--dark);
+  margin-bottom: 24px;
+}
+
+.patron-secretary-wrap .sp-card {
+  width: min(300px, 100%);
+  text-align: left;
+}
+
+/* Light Variant for Centered Organising Secretary Card */
+.sp-card.sp-card--light {
+  background: #ffffff;
+  border-color: var(--border);
+  box-shadow: 0 18px 40px rgba(13, 13, 15, 0.08);
+}
+
+.sp-card--light .sp-name-row h2 {
+  color: #161412;
+  transition: color 0.35s var(--motion-ease);
+}
+
+.sp-card--light .sp-desc {
+  color: #5c5752;
+}
+
+.sp-card--light .sp-meta {
+  color: #3f3c3a;
+  transition: color 0.35s var(--motion-ease);
+}
+
+.sp-card--light .sp-action-btn {
+  background: #161412;
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.sp-card--light:hover .sp-name-row h2,
+.sp-card--light:hover .sp-meta {
+  color: #ffffff;
+}
+
+.sp-card--light:hover .sp-desc {
+  color: #e4e2de;
+}
+
+.sp-card--light:hover .sp-action-btn {
+  background: #ffffff;
+  color: #161412;
+}
+
+/* =========================================
    ABOUT & OBJECTIVES
    ========================================= */
 .about-grid {
